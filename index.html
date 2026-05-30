@@ -1,0 +1,52 @@
+<div class="painel-container">
+    <div class="painel-header">
+        <h3>Painel de Configurações CHIP</h3>
+    </div>
+    <div class="painel-body">
+        <div class="opcao">
+            <label>Aumentar Velocidade</label>
+            <input type="checkbox" id="cheat-velocidade">
+        </div>
+        <div class="opcao">
+            <label>Munição Infinita</label>
+            <input type="checkbox" id="cheat-municao">
+        </div>
+        <button onclick="ativarModoDeus()">Ativar Modo Deus</button>
+    </div>
+</div>
+.painel-container {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 250px;
+    background-color: rgba(20, 20, 20, 0.9);
+    color: #00ff00; /* Estilo hacker/matriz */
+    font-family: Arial, sans-serif;
+    border: 2px solid #00ff00;
+    border-radius: 8px;
+    z-index: 9999; /* Garante que fica por cima de tudo */
+    padding: 15px;
+}
+
+.painel-header h3 {
+    margin: 0 0 15px 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+.opcao {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    background-color: #00ff00;
+    color: black;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
